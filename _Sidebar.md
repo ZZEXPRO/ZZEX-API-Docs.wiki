@@ -1,8 +1,8 @@
 ## REST API描述
 ### 交易查询
--[单个订单交易明细](http://www.baidu.com)
+ - [获取单个订单的交易明细](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E5%8D%95%E4%B8%AA%E8%AE%A2%E5%8D%95%E7%9A%84%E4%BA%A4%E6%98%93%E6%98%8E%E7%BB%86)
  - [订单列表](http://www.baidu.com)
- * [成交记录](http://www.baidu.com)
+ - [成交记录](http://www.baidu.com)
 ### 账户查询
     - [单个币产](http://www.baidu.com)
     - [会员资产列表](http://www.baidu.com)
