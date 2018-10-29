@@ -1,4 +1,4 @@
-### 提示码中文解释
+### 错误码提示
 LANG_ILLEGAL_CURRENCY=不存在的币种
 
 LANG_CANNOT_WITHDRAW=暂停提现
