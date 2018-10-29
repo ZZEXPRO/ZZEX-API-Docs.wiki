@@ -1,4 +1,5 @@
 ## REST API描述
+### [REST API描述](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/API-%E6%8F%8F%E8%BF%B0)
 ### [签名认证](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81)
 ### 交易查询
  - [获取单个订单交易明细](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E5%8D%95%E4%B8%AA%E8%AE%A2%E5%8D%95%E7%9A%84%E4%BA%A4%E6%98%93%E6%98%8E%E7%BB%86)
