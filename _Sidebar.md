@@ -12,6 +12,7 @@
  - [行情汇总](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%A1%8C%E6%83%85%E6%B1%87%E6%80%BB)
  - [市场深度](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E5%AF%B9%E5%B8%82%E5%9C%BA%E6%B7%B1%E5%BA%A6)
  - [获取系统支持的交易对](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E7%9A%84%E4%BA%A4%E6%98%93%E5%AF%B9)
+ - [获取k线数据](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96K%E7%BA%BF%E6%95%B0%E6%8D%AE) 
 ### 订单
  - [创建交易订单](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E5%88%9B%E5%BB%BA%E4%BA%A4%E6%98%93%E8%AE%A2%E5%8D%95)
  - [取消交易订单](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E5%8F%96%E6%B6%88%E4%BA%A4%E6%98%93%E8%AE%A2%E5%8D%95)
