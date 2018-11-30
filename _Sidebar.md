@@ -16,3 +16,5 @@
 ### 订单
  - [创建交易订单](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E5%88%9B%E5%BB%BA%E4%BA%A4%E6%98%93%E8%AE%A2%E5%8D%95)
  - [取消交易订单](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E5%8F%96%E6%B6%88%E4%BA%A4%E6%98%93%E8%AE%A2%E5%8D%95)
+### 公告
+ - [获取公告列表](https://github.com/ZZEXPRO/ZZEX-API-Docs/wiki/%E8%8E%B7%E5%8F%96%E5%85%AC%E5%91%8A%E5%88%97%E8%A1%A8)
