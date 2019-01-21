@@ -1,5 +1,5 @@
 ### 请求描述
-  1.请求根URL：www.zzex.com
+  1.请求根URL：www.zzexvip.com
 
   2.字符集编码：UTF-8
 
