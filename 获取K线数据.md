@@ -1,4 +1,4 @@
-1.请求URL：http://www.zzex.pro/m/kline/{symbol}/{type}/{size}
+1.请求URL：http://www.zzexvip.com/m/kline/{symbol}/{type}/{size}
 
 2.请求类型：GET
 
